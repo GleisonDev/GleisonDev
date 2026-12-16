@@ -10,7 +10,7 @@
 ## 🚀 Sobre mim
 
 Sou desenvolvedor backend com foco em construção de APIs REST robustas utilizando Java e Spring Boot.  
-Atualmente desenvolvendo soluções com Arquitetura Hexagonal, integração com bancos relacionais e NoSQL, e containerização com Docker.
+Atualmente desenvolvendo soluções com Arquitetura Hexagonal, Persistência com PostgreSQL, e containerização com Docker.
 
 Estou constantemente evoluindo minhas habilidades em arquitetura, testes automatizados e microsserviços.
 
@@ -29,7 +29,6 @@ Estou constantemente evoluindo minhas habilidades em arquitetura, testes automat
 
 ## 🗄️ Banco de Dados
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ---
 
@@ -64,7 +63,7 @@ VStore é uma solução de sistema comercial que estou desenvolvendo, com foco e
 - Organização de clientes
 - Backend estruturado com Arquitetura Hexagonal
 - API REST construída com Spring Boot
-- Integração com PostgreSQL e MongoDB
+- Persistência de dados com PostgreSQL
 - Containerização com Docker
 
 O objetivo do projeto é aplicar boas práticas de arquitetura, organização de domínio e construção de APIs escaláveis.
